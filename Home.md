@@ -1,8 +1,6 @@
-# Integrating free NMT and LLMs into CAT tools with MTUOC
+# Module 1. Deployment, Integration and Evaluation
 
-Tutorial held in the EAMT2026 - European Association for Machine Translation, on June, 15th, 2026.
-
-This tutorial is organized in the following sections:
+This module is organized in the following sections:
 
 * [1. The MTUOC project](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/1.-The-MTUOC-project)
 
@@ -22,11 +20,4 @@ This tutorial is organized in the following sections:
   * [5.1. SalamandraTA](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/5.1.-SalamandraTA)
   * [5.2. Gemma4](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/5.2.-Gemma)
 
-This tutorial is partially supported by the projects:
-
-LLMTrad-IBE: Large Language Models for the translation of low-resource Romance languages of the Iberian peninsula (PID2024-158157OB-C33)
-
-TamTAS: Terminology-Aware Machine Translation for Accessible Science (Chist-era, PCI2025-167063-2)
-
-<img width="278" height="52" alt="image" src="https://github.com/user-attachments/assets/c708ca03-f430-4f55-be2e-ef861843d737" />
 
