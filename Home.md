@@ -2,7 +2,7 @@
 
 This module is organized in the following sections:
 
-* [1. The MTUOC project](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/1.-The-MTUOC-project)
+* [1. The MTUOC project](https://github.com/MTUOC-course/Module-1.-Deployment-Integration-and-Evaluation/wiki/1.-The-MTUOC-project)
 
 * [2. Open Neural Machine Translation models](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/2.-Open-Neural-Machine-Translation-models)
 
