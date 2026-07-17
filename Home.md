@@ -13,6 +13,8 @@ This module is organized in the following sections:
   * 3.1. OmegaT
     * [3.1.a. OmegaT basics](https://hackmd.io/@omegat/for_cat_beginners)
     * [3.1.b. OmegaT plugin](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/3.1.b.-OmegaT-plugin)
+  * 3.2. Trados
+    * [3.2.a. MTUOC-Trados-plugin]()
 
 * [4. Large Language Models and translation](https://github.com/mtuoc/EAMT2026-Tutorial/wiki/4.-Large-Language-Models-and-translation)
 
